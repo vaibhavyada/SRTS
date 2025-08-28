@@ -1,0 +1,8 @@
+streamlit==1.37.1
+pandas>=2.2,<3
+numpy>=1.26,<3
+SQLAlchemy==2.0.34
+pydantic==2.8.2
+python-dateutil==2.9.0.post0
+plotly==5.23.0
+qrcode==7.4.2
